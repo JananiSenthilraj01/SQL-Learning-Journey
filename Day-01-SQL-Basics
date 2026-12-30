@@ -1,0 +1,18 @@
+create database de_project;
+USE de_project;
+create table test(
+sno INT,
+name VARCHAR(100)
+);
+select * from test;
+insert into test(sno,name) values (1,'Janani');
+insert into test(sno,name) values (2,'Nandhini');
+ALTER TABLE test
+ADD PRIMARY KEY (sno);
+update test
+set name='s.janani',
+sno = 3 where sno=1;
+delete from test where sno=3; 
+truncate table test;
+drop table test;
+select * from test; i want to add my sql commands into github give instructions
